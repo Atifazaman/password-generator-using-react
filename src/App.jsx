@@ -54,13 +54,15 @@ function App() {
               min={0}
               max={100}
               value={length}
+              id="lengthInput"
               onChange={(e) => setLength(e.target.value)}
             />
-            Length: {length}
-            <input type="checkbox" checked={allowNumbers} onChange={()=>setAllowNumbers(!allowNumbers)} />
-            Numbers
-             <input type="checkbox" checked={allowCharacters} onChange={()=>setAllowCharacters(!allowCharacters)} />
-            Characters
+            <label htmlFor="lengthInput">Length: {length}</label>
+            <input type="checkbox" id="numberInput" checked={allowNumbers} onChange={()=>setAllowNumbers((prev)=>!prev)} />
+             <label htmlFor="numberInput">Numbers</label>
+             <input type="checkbox" id="characterInput" checked={allowCharacters} onChange={()=>setAllowCharacters((prev)=>!prev)} />
+              <label htmlFor="characterInput">Characters</label>
+            
           </div>
         </div>
       </div>
